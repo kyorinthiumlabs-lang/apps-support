@@ -38,3 +38,20 @@ The local edits do not publish themselves.
 
 Mosaica support describes the current Android release, local progress, 14
 languages and AdMob advertising. No unverified store download link is included.
+
+## Haunted Museum series and Reverse Audio (November 26, 2026)
+
+Added to `index.html`, `privacy.html` and `terms.html`, with icons
+`haunted-museum-turkish-icon.png` and `reverse-audio-icon.png`. Upload every
+file in this folder to the Pages repository.
+
+- Haunted Museum (all five mythology games): `index.html#haunted-museum`,
+  help `index.html#haunted-museum-help`, privacy `privacy.html#haunted-museum`.
+  The privacy section names the whole series, so the Greek, Egyptian, Norse and
+  Japanese games need no new policy; only change "coming soon" on the index card
+  when one is released.
+- Reverse Audio: `index.html#reverse-audio`, privacy `privacy.html#reverse-audio`.
+
+Store listing URLs for these games:
+- Privacy Policy: `https://tolgakurt.github.io/apps-support/privacy.html#haunted-museum`
+- Support: `https://tolgakurt.github.io/apps-support/#haunted-museum`
