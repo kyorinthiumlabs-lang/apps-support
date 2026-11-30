@@ -14,15 +14,15 @@ This folder is a ready-to-publish GitHub Pages support site for multiple mobile 
    `Branch: main`
    `Folder: / (root)`
 5. Your URLs should become:
-   `https://tolgakurt.github.io/apps-support/`
-   `https://tolgakurt.github.io/apps-support/privacy.html`
+   `https://kyorinthiumlabs-lang.github.io/apps-support/`
+   `https://kyorinthiumlabs-lang.github.io/apps-support/privacy.html`
 
 ## Store listing URLs
 
 Use these in App Store Connect / Google Play Console:
 
-- Support URL: `https://tolgakurt.github.io/apps-support/`
-- Privacy Policy URL: `https://tolgakurt.github.io/apps-support/privacy.html`
+- Support URL: `https://kyorinthiumlabs-lang.github.io/apps-support/`
+- Privacy Policy URL: `https://kyorinthiumlabs-lang.github.io/apps-support/privacy.html`
 
 If your GitHub username or repository name is different, replace the URLs accordingly.
 
@@ -39,19 +39,28 @@ The local edits do not publish themselves.
 Mosaica support describes the current Android release, local progress, 14
 languages and AdMob advertising. No unverified store download link is included.
 
-## Haunted Museum series and Reverse Audio (November 26, 2026)
+## Haunted Museum series (November 26, 2026)
 
-Added to `index.html`, `privacy.html` and `terms.html`, with icons
-`haunted-museum-turkish-icon.png` and `reverse-audio-icon.png`. Upload every
-file in this folder to the Pages repository.
+Added to `index.html`, `privacy.html` and `terms.html`, with the icon
+`haunted-museum-turkish-icon.png`. Upload every file in this folder to the
+Pages repository.
 
 - Haunted Museum (all five mythology games): `index.html#haunted-museum`,
   help `index.html#haunted-museum-help`, privacy `privacy.html#haunted-museum`.
   The privacy section names the whole series, so the Greek, Egyptian, Norse and
   Japanese games need no new policy; only change "coming soon" on the index card
   when one is released.
-- Reverse Audio: `index.html#reverse-audio`, privacy `privacy.html#reverse-audio`.
 
 Store listing URLs for these games:
-- Privacy Policy: `https://tolgakurt.github.io/apps-support/privacy.html#haunted-museum`
-- Support: `https://tolgakurt.github.io/apps-support/#haunted-museum`
+- Privacy Policy: `https://kyorinthiumlabs-lang.github.io/apps-support/privacy.html#haunted-museum`
+- Support: `https://kyorinthiumlabs-lang.github.io/apps-support/#haunted-museum`
+
+## Survive the Darkness: Last Ember (November 30, 2026)
+
+Added to `index.html` (card and help), `privacy.html` and `terms.html`, with the
+icon `survive-the-darkness-icon.png`. Who Am I? / Ben Kimim? and Reverse Audio
+were removed from every page (and `reverse-audio-icon.png` from the folder).
+
+Store listing URLs for this game:
+- Privacy Policy: `https://kyorinthiumlabs-lang.github.io/apps-support/privacy.html#survive-the-darkness`
+- Support: `https://kyorinthiumlabs-lang.github.io/apps-support/#survive-the-darkness`
